@@ -1,0 +1,18 @@
+{
+  "characters": [
+    {"name": "Warrior", "level": 1, "power": 5, "toughness": 8},
+    {"name": "Mage",    "level": 1, "power": 4, "toughness": 6},
+    {"name": "Rogue",   "level": 1, "power": 6, "toughness": 5},
+    {"name": "Cleric",  "level": 1, "power": 3, "toughness": 9}
+  ],
+  "actions": [
+    {"name": "Warrior_Attack", "type": "Attack", "energyCost": 1, "linkedCharacter": "Warrior", "effect": "attack"},
+    {"name": "Warrior_Spell",  "type": "Spell",  "energyCost": 1, "linkedCharacter": "Warrior", "effect": "spellDamage"},
+    {"name": "Mage_Attack",    "type": "Attack", "energyCost": 1, "linkedCharacter": "Mage",    "effect": "attack"},
+    {"name": "Mage_Spell",     "type": "Spell",  "energyCost": 1, "linkedCharacter": "Mage",    "effect": "spellDamage"},
+    {"name": "Rogue_Attack",   "type": "Attack", "energyCost": 1, "linkedCharacter": "Rogue",   "effect": "attack"},
+    {"name": "Rogue_Spell",    "type": "Spell",  "energyCost": 1, "linkedCharacter": "Rogue",   "effect": "spellDamage"},
+    {"name": "Cleric_Attack",  "type": "Attack", "energyCost": 1, "linkedCharacter": "Cleric",  "effect": "attack"},
+    {"name": "Cleric_Spell",   "type": "Spell",  "energyCost": 1, "linkedCharacter": "Cleric",  "effect": "spellHeal"}
+  ]
+}
